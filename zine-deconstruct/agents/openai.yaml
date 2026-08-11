@@ -1,0 +1,4 @@
+interface:
+  display_name: "Zine Deconstruct"
+  short_description: "竖向二分构图：上半保留写实摄影、下半东方极简解构水墨构成，哑光米白艺术纸画册明信片风格"
+  default_prompt: "Use $zine-deconstruct to transform this photo into a vertical split poster: truthful photography on top, Eastern minimalist deconstructivist ink illustration below, on matte off-white art paper with a thin serif English title at the bottom."
